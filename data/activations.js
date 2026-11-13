@@ -60,6 +60,20 @@ export const activationGroups = [
         image: '/images/activations/images/Live%20Debossing.webp',
         projects: [
           {
+            client: 'Frédérique Constant',
+            subject: 'Leather Debossing',
+            caption:
+              'A curated selection of leather luggage tags, card holders, valet trays and charms, with each guest’s chosen piece individually finished with live initial debossing.',
+            images: ['/images/activations/images/frederique-constant-leather-debossing.webp'],
+          },
+          {
+            client: 'Lamborghini',
+            subject: 'Live Debossing',
+            caption:
+              'A bespoke personalisation bar for 200 guests at Yas Marina Circuit, offering a choice of leather pieces and colours, each personalised with initials debossed live.',
+            images: ['/images/activations/images/lamborghini-live-debossing.webp'],
+          },
+          {
             client: 'NORQAIN',
             subject: 'Valet Trays',
             caption:
@@ -100,6 +114,13 @@ export const activationGroups = [
           'A refined live personalisation experience for selected metal, acrylic and glass products. Guests can personalise bottles, tags, keychains, keepsakes and other items with names, initials or short messages.',
         image: '/images/activations/images/Live%20Engraving.webp',
         projects: [
+          {
+            client: 'SMK Sheikha Event',
+            subject: 'Gold Engraving',
+            caption:
+              'A private workshop for Her Highness Sheikha Shaikha Al Nahyan with SMK Private Tennis, where guests engraved gold designs and composed their own elegant framed artworks.',
+            images: ['/images/activations/images/smk-gold-engraving.webp'],
+          },
           {
             client: 'Harvey Nichols',
             subject: 'Christmas Baubles',
@@ -181,6 +202,13 @@ export const activationGroups = [
           'Names, initials, logos or custom designs applied using heat-press techniques. Suitable for T-shirts, caps, tote bags, pouches, aprons and other fabric items.',
         image: '/images/activations/images/Heat%20Press%20Personalisation.webp',
         projects: [
+          {
+            client: 'EDIT × Subko',
+            subject: 'Patch & Press Bar',
+            caption:
+              'Custom stickers, each digitally illustrated by our artist, chosen and arranged by guests on branded tote bags, then heat-pressed live to create a personalised keepsake.',
+            images: ['/images/activations/images/edit-subko-patch-and-press.webp'],
+          },
           {
             client: 'Drop District',
             subject: 'FIFA-Themed Personalisation',
