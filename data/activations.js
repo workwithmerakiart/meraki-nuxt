@@ -60,6 +60,13 @@ export const activationGroups = [
         image: '/images/activations/images/Live%20Debossing.webp',
         projects: [
           {
+            client: 'FANR',
+            subject: 'UAE-Inspired Leather Debossing',
+            caption:
+              'Bespoke leather tags crafted in camel and palm tree shapes, personalised through live debossing for 200 guests—a meaningful tribute to UAE heritage for Eid Al Etihad.',
+            images: ['/images/activations/images/fanr-uae-inspired-leather-debossing.webp'],
+          },
+          {
             client: 'Frédérique Constant',
             subject: 'Leather Debossing',
             caption:
@@ -163,7 +170,15 @@ export const activationGroups = [
         description:
           'Precision laser personalisation for a clean and contemporary finish. Names, initials, logos, artwork or selected designs can be engraved onto suitable materials, including wood, acrylic, leather and metal. Ideal for branded gifting and high-volume event personalisation.',
         image: '/images/activations/images/laser%20engraving.webp',
-        projects: [],
+        projects: [
+          {
+            client: 'Splash',
+            subject: 'Live Luggage Tag Engraving',
+            caption:
+              '350 guests personalised their luggage tags in just two hours, choosing their fonts, names and text before watching each piece come to life through precision laser engraving.',
+            images: ['/images/activations/images/splash-luggage-tag-engraving.webp'],
+          },
+        ],
       },
       {
         id: 'live-calligraphy',
@@ -252,6 +267,13 @@ export const activationGroups = [
         image: '/images/activations/images/Perfume%20&%20Fragrance%20Bar.webp',
         projects: [
           {
+            client: 'Presight',
+            subject: 'Perfume Making',
+            caption:
+              'An immersive fragrance workshop within Presight’s Eid Al Etihad celebration for 50 guests, exploring scent notes and blending them into personal signature perfumes.',
+            images: ['/images/activations/images/presight-perfume-making.webp'],
+          },
+          {
             client: 'Performansion',
             subject: 'Car Diffuser Bar',
             caption: 'Guests selected their preferred scent and created personalised car diffusers to take home.',
@@ -286,6 +308,13 @@ export const activationGroups = [
           'A fragrance experience inspired by the traditions of the region. Guests can create or customise their own bakhoor blend by selecting scents and ingredients, followed by personalised packaging.',
         image: '/images/activations/images/Bakhoor%20Bar.webp',
         projects: [
+          {
+            client: 'SMK Private Tennis',
+            subject: 'Bakhoor Blending',
+            caption:
+              'A bespoke sensory experience for Her Highness Sheikha Shaikha Al Nahyan, where guests explored rich aromatic ingredients and blended their own bakhoor, beautifully presented in branded tins.',
+            images: ['/images/activations/images/smk-private-tennis-bakhoor-blending.webp'],
+          },
           {
             client: 'Graff',
             subject: 'Bakhoor Bar',
@@ -374,6 +403,21 @@ export const activationGroups = [
         image: '/images/activations/images/Charm%20Bar.webp',
         projects: [
           {
+            client: 'Splash',
+            subject: 'Phone Charm Bar',
+            caption:
+              'Part of Splash’s customisation experience for over 250 guests, inviting guests to mix and match playful charms for a personal touch to their phones.',
+            images: ['/images/activations/images/splash-phone-charm-bar.webp'],
+          },
+          {
+            client: 'Splash',
+            subject: 'Scarf Charm Bar',
+            caption:
+              'A curated charm bar at Splash’s event for over 250 guests, transforming scarves into statement accessories through individually chosen embellishments.',
+            images: ['/images/activations/images/splash-scarf-charm-bar.webp'],
+            focus: '45% 50%',
+          },
+          {
             client: 'G-SHOCK',
             subject: 'Personalised Luggage Tag Charm Bar',
             caption:
@@ -390,6 +434,13 @@ export const activationGroups = [
         image: '/images/activations/images/Jewellery%20Making.webp',
         projects: [
           {
+            client: 'Presight',
+            subject: 'Tasbih Making',
+            caption:
+              'A mindful celebration of tradition and creativity at Presight’s 50-guest Eid Al Etihad event, where guests selected and arranged beads to craft their own tasbih.',
+            images: ['/images/activations/images/presight-tasbih-making.webp'],
+          },
+          {
             client: 'Vintage Horology',
             subject: 'Tasbih-Making Experience',
             caption:
@@ -405,6 +456,13 @@ export const activationGroups = [
           'A high-impact customisation experience where guests personalise accessories and lifestyle items using rhinestones, crystals and decorative embellishments. Suitable for tumblers, pouches, bags, caps, phone cases, denim pieces, mirrors and other selected products.',
         image: '/images/activations/images/Bedazzle%20Bar.webp',
         projects: [
+          {
+            client: 'Splash',
+            subject: 'Denim Pouch Bedazzling',
+            caption:
+              'Denim met sparkle at Splash’s event for over 250 guests, with hand-applied gems transforming everyday pouches into personalised statement pieces.',
+            images: ['/images/activations/images/splash-denim-pouch-bedazzling.webp'],
+          },
           {
             client: 'Kosas',
             subject: 'Bedazzle Bar',
@@ -743,6 +801,13 @@ export const activationGroups = [
         image: '/images/activations/images/Live%20Origami%20Art.webp',
         imageFocus: '50% 36%',
         projects: [
+          {
+            client: 'Chattels & More',
+            subject: 'Christmas Furoshiki Gift Wrapping',
+            caption:
+              'A festive celebration of Japanese fabric wrapping, where guests learned elegant folds and decorative knots to give their Christmas gifts a beautifully crafted finish.',
+            images: ['/images/activations/images/chattels-and-more-furoshiki-gift-wrapping.webp'],
+          },
           {
             client: 'Marli New York',
             subject: 'Live Origami Flowers',
