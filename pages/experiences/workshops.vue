@@ -72,14 +72,14 @@ const workshopsData = [
         price: "100 AED",
         vat: true,
         vatValue: 5,
-        dateTs: Date.parse('2027-01-10T00:00:00Z'),
+        dateTs: Date.parse('2027-01-03T00:00:00Z'),
         sessions: [
-          { startISO: "2027-01-10T15:00:00+04:00", endISO: "2027-01-10T17:00:00+04:00" },
+          { startISO: "2027-01-03T15:00:00+04:00", endISO: "2027-01-03T17:00:00+04:00" },
         ],
         sections: [
           {
             icon: CalendarDaysIcon,
-            text: "Sunday, 10 January 2027",
+            text: "Sunday, 3 January 2027",
           },
           {
             icon: ClockIcon,
@@ -93,7 +93,7 @@ const workshopsData = [
         modal: true,
         modalContent: {
           title: "Vision Board Workshop",
-          dates: "Sunday, 10 January 2027",
+          dates: "Sunday, 3 January 2027",
           time: "3:00 PM – 5:00 PM",
           location: "Meraki Art Studio, Al Quoz 3, Dubai",
           price: "100 AED",
