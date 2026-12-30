@@ -66,6 +66,7 @@ const workshopsData = [
     // entry per session day. Keep these in sync with the displayed date/time above.
     sections: [
       {
+        id: "vision-board-2027-01-03",
         badge: "THE NEW YEAR EDIT",
         image: "/images/workshops/vision-board.jpeg",
         title: "Vision Board Workshop",
@@ -94,6 +95,47 @@ const workshopsData = [
         modalContent: {
           title: "Vision Board Workshop",
           dates: "Sunday, 3 January 2027",
+          time: "3:00 PM – 5:00 PM",
+          location: "Meraki Art Studio, Al Quoz 3, Dubai",
+          price: "100 AED",
+          vat: true,
+          vatValue: 5,
+          registerText: "Book Now",
+          imageSrc: "/images/workshops/vision-board.jpeg",
+          imageCaption: "Vision Board Workshop at Meraki Art Studio",
+          content: "<p>Start 2027 with intention! Create your own vision board using inspiring images, affirmations, meaningful words and creative materials. Explore your personal goals, visualise your dreams and put together a beautiful board representing everything you want to achieve in the year ahead.</p><p><strong>Includes:</strong></p><ul class='list-disc pl-5 space-y-1'><li>Vision board materials</li><li>Magazines, images and creative stationery</li><li>Guided vision-setting activity</li><li>Finished vision board to take home</li><li>Complimentary drink</li></ul>",
+        },
+      },
+      {
+        id: "vision-board-2027-01-10",
+        badge: "THE NEW YEAR EDIT",
+        image: "/images/workshops/vision-board.jpeg",
+        title: "Vision Board Workshop",
+        price: "100 AED",
+        vat: true,
+        vatValue: 5,
+        dateTs: Date.parse('2027-01-10T00:00:00Z'),
+        sessions: [
+          { startISO: "2027-01-10T15:00:00+04:00", endISO: "2027-01-10T17:00:00+04:00" },
+        ],
+        sections: [
+          {
+            icon: CalendarDaysIcon,
+            text: "Sunday, 10 January 2027",
+          },
+          {
+            icon: ClockIcon,
+            text: "3:00 PM – 5:00 PM",
+          },
+          {
+            icon: MapPinIcon,
+            text: "Meraki Art Studio, Al Quoz 3, Dubai",
+          },
+        ],
+        modal: true,
+        modalContent: {
+          title: "Vision Board Workshop",
+          dates: "Sunday, 10 January 2027",
           time: "3:00 PM – 5:00 PM",
           location: "Meraki Art Studio, Al Quoz 3, Dubai",
           price: "100 AED",
